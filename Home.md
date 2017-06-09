@@ -10,3 +10,10 @@ But I figured out, that some graphical interface would be great and that's why A
 ## Want to try it?
 If you want to use Astech, I can provide link, login and password. Ask me here on GitHub, or at Battletech forum: http://bg.battletech.com/forums/index.php?topic=57664.0
 
+## Some screenshots:
+![](https://github.com/seem8/astech/blob/master/app/screenshots/1.jpg)
+![](https://github.com/seem8/astech/blob/master/app/screenshots/2.jpg)
+![](https://github.com/seem8/astech/blob/master/app/screenshots/3.jpg)
+![](https://github.com/seem8/astech/blob/master/app/screenshots/4.jpg)
+![](https://github.com/seem8/astech/blob/master/app/screenshots/5.jpg)
+![](https://github.com/seem8/astech/blob/master/app/screenshots/6.jpg)
