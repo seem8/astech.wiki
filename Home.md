@@ -8,5 +8,5 @@ MegaMek has no dedicated server software, just a parameter to launch as a headle
 But I figured out, that some graphical interface would be great, and that's why Astech is here. I created video tutorial for new users: https://youtu.be/r5_qf0LX8p4
 
 ## Want to try it?
-If you want to use Astech, I can provide link, login and password. Ask me here, on GitHub, or on Battletech forum: http://bg.battletech.com/forums/index.php?topic=57664.0
+If you want to use Astech, I can provide link, login and password. Ask me here on GitHub, or at Battletech forum: http://bg.battletech.com/forums/index.php?topic=57664.0
 
